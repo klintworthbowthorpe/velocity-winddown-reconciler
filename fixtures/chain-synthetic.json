@@ -1,0 +1,93 @@
+[
+  {
+    "chain": "solana",
+    "tx_hash": "SYNTH_TX_001_SELF_WITHDRAW",
+    "instruction_index": 0,
+    "wallet": "SYNTH_WALLET_A",
+    "subaccount": "main",
+    "asset": "USDT",
+    "amount": 12500.0,
+    "timestamp_utc": "2026-12-20T11:15:00Z",
+    "direction": "inbound",
+    "label": "withdrawal",
+    "signer_requested": false
+  },
+  {
+    "chain": "solana",
+    "tx_hash": "SYNTH_TX_002_AUTO_REFUND",
+    "instruction_index": 0,
+    "wallet": "SYNTH_WALLET_A",
+    "subaccount": "sub-1",
+    "asset": "USDT",
+    "amount": 4300.5,
+    "timestamp_utc": "2027-01-03T06:22:10Z",
+    "direction": "inbound",
+    "label": "auto_refund",
+    "signer_requested": false
+  },
+  {
+    "chain": "solana",
+    "tx_hash": "SYNTH_TX_002_AUTO_REFUND",
+    "instruction_index": 0,
+    "wallet": "SYNTH_WALLET_A",
+    "subaccount": "sub-1",
+    "asset": "USDT",
+    "amount": 4300.5,
+    "timestamp_utc": "2027-01-03T06:22:10Z",
+    "direction": "inbound",
+    "label": "auto_refund",
+    "signer_requested": false
+  },
+  {
+    "chain": "solana",
+    "tx_hash": "SYNTH_TX_003_FORCE_CLOSE",
+    "instruction_index": 1,
+    "wallet": "SYNTH_WALLET_B",
+    "subaccount": "main",
+    "asset": "SOL",
+    "amount": 17.81,
+    "timestamp_utc": "2027-01-04T09:05:40Z",
+    "direction": "inbound",
+    "label": "auto_refund",
+    "signer_requested": false
+  },
+  {
+    "chain": "solana",
+    "tx_hash": "SYNTH_TX_004_ORPHAN",
+    "instruction_index": 0,
+    "wallet": "SYNTH_WALLET_Z",
+    "subaccount": "",
+    "asset": "USDC",
+    "amount": 250.0,
+    "timestamp_utc": "2027-01-05T14:00:00Z",
+    "direction": "inbound",
+    "label": "unknown",
+    "signer_requested": false
+  },
+  {
+    "chain": "solana",
+    "tx_hash": "SYNTH_TX_005_PHISH_ALERT",
+    "instruction_index": 0,
+    "wallet": "SYNTH_WALLET_C",
+    "subaccount": "main",
+    "asset": "USDC",
+    "amount": 0.0,
+    "timestamp_utc": "2027-01-02T03:00:00Z",
+    "direction": "inbound",
+    "label": "claim_prompt",
+    "signer_requested": true
+  },
+  {
+    "chain": "solana",
+    "tx_hash": "SYNTH_TX_006_DFX_CLAIM",
+    "instruction_index": 0,
+    "wallet": "SYNTH_WALLET_D",
+    "subaccount": "main",
+    "asset": "DFX",
+    "amount": 6400.0,
+    "timestamp_utc": "2027-01-06T12:00:00Z",
+    "direction": "inbound",
+    "label": "dfx_claim",
+    "signer_requested": false
+  }
+]
