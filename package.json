@@ -1,0 +1,14 @@
+{
+  "name": "velocity-winddown-reconciler",
+  "version": "1.0.0",
+  "description": "Zero-dependency read-only reconciliation & audit-proof engine for the Velocity Exchange Dec 31, 2026 wind-down and Jan 1–7, 2027 auto-refund window.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "reconcile": "node src/reconcile.mjs --ledger fixtures/ledger-synthetic.csv --chain fixtures/chain-synthetic.json"
+  },
+  "license": "MIT"
+}
