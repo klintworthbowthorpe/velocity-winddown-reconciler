@@ -1,0 +1,7 @@
+wallet,subaccount,asset,expected_amount,category,notes
+SYNTH_WALLET_A,main,USDT,12500.00,exchange_balance,Self-withdrawal during reduce-only window
+SYNTH_WALLET_A,sub-1,USDT,4300.50,exchange_balance,Subaccount auto-refund expected Jan 1-7
+SYNTH_WALLET_B,main,SOL,18.25,exchange_balance,Force-close slippage check
+SYNTH_WALLET_C,main,USDC,9100.00,exchange_balance,No refund observed yet
+SYNTH_WALLET_D,main,DFX,6400.00,dfx_claim,April 1 2026 exploit recovery claim token
+SYNTH_WALLET_E,validator,dSOL,120.00,sanctum_validator_dsol,Staked via Sanctum validator outside exchange
