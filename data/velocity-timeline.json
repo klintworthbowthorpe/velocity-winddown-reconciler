@@ -1,0 +1,24 @@
+{
+  "protocol": "Velocity Exchange (Drift successor)",
+  "source": "https://velocity.exchange/blog/velocity-wind-down-faq",
+  "verified_date_utc": "2026-12-23",
+  "milestones_utc": {
+    "drift_incident_oracle_snapshot": "2026-04-01T16:06:00Z",
+    "drift_incident_pause": "2026-04-01T18:31:47Z",
+    "velocity_reduce_only": "2026-12-16T14:00:00Z",
+    "insurance_fund_cooldown_deadline": "2026-12-18T00:00:00Z",
+    "velocity_app_offline": "2026-12-31T00:00:00Z",
+    "auto_refund_window_start": "2027-01-01T00:00:00Z",
+    "auto_refund_window_end": "2027-01-07T23:59:59Z",
+    "dfx_claim_deadline": "2028-01-01T00:00:00Z"
+  },
+  "rules": {
+    "auto_refund_requires_signature": false,
+    "auto_refund_requires_claim_site": false,
+    "subaccounts_return_to_owner_wallet": true,
+    "dfx_redeemable_1_to_1_usdt": false,
+    "dfx_claim_portal": "dfx.drift.trade",
+    "sanctum_validator_dsol_is_exchange_asset": false,
+    "deposited_dsol_is_exchange_asset": true
+  }
+}
